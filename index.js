@@ -129,7 +129,7 @@ run().catch(console.dir);
 
 
 app.get('/', (req, res) => {
-    res.send('Coffee Server Running Now!!!');
+    res.send('Coffee Server Running on Vercel Now!!!');
 })
 
 app.listen(port, () => {
